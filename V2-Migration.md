@@ -44,4 +44,5 @@ The following functions have been removed,
 
 ### Error Renamed
 
-* `NotFoundError` has been renamed to `ResourceNotFoundError`
+* `PropertySourceDoesNotExistErr` has been renamed to `ErrPropertySourceDoesNotExist`
+* `NotFoundError` has been renamed to `ErrResourceNotFound`
