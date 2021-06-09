@@ -27,6 +27,7 @@ V1 allowed only files of type JSON or YAML to be retrieved from the Config Serve
 * `ConfigClient` is now `Client`
 * Functions `NewLocalClientFromEnv`, `NewLocalClient`, `NewCloudClient`, and `NewOAuth2Client` are removed
     * Use the universal `New` function and instead pass options (e.g. `LocalEnv`, `Local`, `DefaultCFService`, and `OAuth2`)
+    * See [examples](https://github.com/Piszmog/cloudconfigclient/tree/main/examples) for V2 usages
 
 ### Retrieve Configurations
 
