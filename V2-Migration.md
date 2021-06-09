@@ -16,7 +16,7 @@ No longer are there separate functions that need to be called to build a `Client
 
 V1 exposed a number of functions that built or retrieved unrelated data. These have been removed to slim down the APIs and make things easier to maintain.
 
-### Additional Resource Function
+### Additional Resource Functions
 
 V1 allowed only files of type JSON or YAML to be retrieved from the Config Server. Now XML files can be retrieved. Also, for any files that do not fit into these formats (e.g. Text or Properties), there are new functions - `GetFileRaw` and `GetFromFromBranchRaw`.
  
