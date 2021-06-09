@@ -1,6 +1,6 @@
 ## Why a V2?
 
-When I initially developed the library, I was not too familiar with idiomatic Go, there was some trickery done to get things to work (e.g. URL buidling), and I was ok with how I built it. I felt I could do better.
+When I initially developed the library, there was some trickery done to get things to work (e.g. URL buidling), and I was ok with how I built it. I felt I could do better.
 
 So I decided to create a V2 where I fix some issues that were bugging me, make things easier to use, and remove the inefficient code.
 
